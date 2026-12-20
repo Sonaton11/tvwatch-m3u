@@ -15982,14 +15982,12 @@ http://185.9.2.18/chid_521/index.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="mfm" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg",mfm
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="MTV Lebanon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",MTV Lebanon
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
-#EXTINF:-1 tvg-country="LB" tvg-name="MTV Lebanon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png",MTV Lebanon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv_lebanon/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-country="LB" tvg-name="Nabaa TV" tvg-logo="https://i.imgur.com/p8eRgSs.pn",Nabaa TV
+#EXTINF:-1 tvg-country="LB" tvg-name="Nabaa TV" tvg-logo="https://i.imgur.com/p8eRgSs.png",Nabaa TV
 http://31.14.40.237:1935/live/Nabaa/playlist.m3u8
-#EXTINF:-1 tvg-country="LB" tvg-name="Nabaa TV" tvg-logo="https://i.imgur.com/p8eRgSs.pn",Nabaa TV
+#EXTINF:-1 tvg-country="LB" tvg-name="Nabaa TV" tvg-logo="https://i.imgur.com/p8eRgSs.png",Nabaa TV
 https://5dc7d824154d0.streamlock.net/live/Nabaa/playlist.m3u8
-#EXTINF:-1 tvg-country="LB" tvg-name="Nabaa TV" tvg-logo="https://i.imgur.com/p8eRgSs.pn",Nabaa TV
+#EXTINF:-1 tvg-country="LB" tvg-name="Nabaa TV" tvg-logo="https://i.imgur.com/p8eRgSs.png",Nabaa TV
 https://655ca86f46b1f.streamlock.net/live/Nabaa/playlist.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="Nour Al Koddass" tvg-logo="https://i.imgur.com/dF4Mvts.png",Nour Al Koddass
 https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
@@ -16003,7 +16001,7 @@ https://svs.itworkscdn.net/nour9satlive/livestream/playlist.m3u8
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="Noursat English" tvg-logo="https://i.imgur.com/RC5Kw82.png",Noursat English
 https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="LB" tvg-name="One TV" tvg-logo="https://i.imgur.com/O4DuR9G.png",One TV
+#EXTINF:-1 tvg-country="LB" tvg-name="One" tvg-logo="https://i.imgur.com/O4DuR9G.png",One
 https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="OneFM" tvg-logo="https://i.ibb.co/Vp2G9wTz/onefmlb.png",OneFM
 https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
@@ -16016,7 +16014,7 @@ https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="Senses TV" tvg-logo="https://i.imgur.com/hnTx8eK.png",Senses TV
 http://31.14.41.69:8080/hls/sensesonline/index.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="Taha TV" tvg-logo="https://i.imgur.com/hdsrxvX.png",Taha TV
-https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
+https://stream.starmenajo.com/hls/app/live/ts:fhd.m3
 #EXTINF:-1 tvg-country="LB" tvg-name="Tele Liban" tvg-logo="https://i.imgur.com/5VPYxJi.png",Tele Liban
 https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
 #EXTINF:-1 tvg-country="LB" tvg-name="UNews",UNews
@@ -16614,7 +16612,7 @@ https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Acustik TV" tvg-logo="https://i.imgur.com/dhiNIng.png",Acustik TV
 https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="ADN 40" tvg-logo="https://i.imgur.com/Og17U9N.png",ADN 40
-https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b5
 #EXTINF:-1 tvg-country="MX" tvg-name="Alcance TV" tvg-logo="https://i.imgur.com/5nYjRlb.png",Alcance TV
 https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="AMX Noticias" tvg-logo="https://i.imgur.com/snIU1UA.jpg",AMX Noticias
@@ -16625,7 +16623,7 @@ https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 https://stream.oursnetworktv.com/latin/encoder13/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="AyM Sports" tvg-logo="https://i.imgur.com/yu3Bpbd.png",AyM Sports
 http://168.196.127.137:6001/play/a06v/index.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-name="Az Ci" tvg-logo="https://i.imgur.com/B5UN7C8.png",Az Ci
+#EXTINF:-1 tvg-country="MX" tvg-name="Az Cinema" tvg-logo="https://i.imgur.com/B5UN7C8.png",Az Cinema
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Az Corazon" tvg-logo="https://i.imgur.com/KIpSdQC.png",Az Corazon
 http://200.115.120.1:8000/play/ca020/index.m3u8
@@ -16643,9 +16641,9 @@ https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-491
 http://186.33.57.100:8000/play/a1x4/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Azteca Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-name="Azteca Uno" tvg-logo="https://i.imgur.com/rRxgBtI.png",Azteca Uno
+#EXTINF:-1 tvg-country="MX" tvg-name="Azteca Uno" tvg-logo="https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8",Azteca Uno
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-name="Azteca Uno" tvg-logo="https://i.imgur.com/rRxgBtI.png",Azteca Uno
+#EXTINF:-1 tvg-country="MX" tvg-name="Azteca Uno" tvg-logo="https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8",Azteca Uno
 http://38.44.109.41:8003/play/a033/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="B15 Fresnillo" tvg-logo="https://i.imgur.com/kaUhEQy.png",B15 Fresnillo
 https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
@@ -16684,7 +16682,7 @@ https://stream-207963.castr.net/65313d270e749722b6474684/live_0424eb20dfbf11ee82
 #EXTINF:-1 tvg-country="MX" tvg-name="Canal 13 Oaxaca" tvg-logo="https://i.imgur.com/SlycKgZ.png",Canal 13 Oaxaca
 https://stream-207963.castr.net/65313d270e749722b6474684/live_0bd65ed0dfbf11ee848c53d8a686e201/index.fmp4.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Canal 13 Puebla" tvg-logo="https://i.imgur.com/SlycKgZ.png",Canal 13 Puebla
-https://stream-207963.castr.ne
+https://stream-207963.castr.net/65313d270e749722b6474684/live_19c1e870dfbf11eeadd41749c3286f4a/index.fmp4.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Canal 13 Tabasco" tvg-logo="https://i.imgur.com/SlycKgZ.png",Canal 13 Tabasco
 https://stream-207963.castr.net/65313d270e749722b6474684/live_185f5f10888711ee83e2f144889e3879/index.fmp4.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Canal 13 Tapachula" tvg-logo="https://i.imgur.com/SlycKgZ.png",Canal 13 Tapachula
@@ -16774,7 +16772,7 @@ http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Distrito Comedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png",Distrito Comedia
 https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Distrito Comedia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/DistritoComediaLOGO2018.png/960px-DistritoComediaLOGO2018.png",Distrito Comedia
-https://streaming.onnethn.
+https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Eclipse TV" tvg-logo="https://i.imgur.com/GiDD8xG.jpg",Eclipse TV
 https://vdo6.instainternet.com:3272/live/jobetalborezlive.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="El Chavo TV" tvg-logo="https://gia.tv/streams/pptv/211465.png",El Chavo TV
@@ -16838,6 +16836,8 @@ http://200.57.28.141:8540/play/a0ln
 #EXTINF:-1 tvg-country="MX" tvg-name="Golden Premier" tvg-logo="https://i.imgur.com/JMa7jws.png",Golden Premier
 http://200.229.147.210:9999/play/a00k/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Golden Premier 2" tvg-logo="https://i.imgur.com/GBlvQBI.png",Golden Premier 2
+http://200.57.28.141:8540/play/a0lo
+#EXTINF:-1 tvg-country="MX" tvg-name="Golden Premier 2" tvg-logo="https://i.imgur.com/GBlvQBI.png",Golden Premier 2
 http://200.229.147.210:9999/play/a00l/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",History
 https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8
@@ -16851,7 +16851,7 @@ https://live-ilce.ovp-vivaro.digital/ovp-origin-abr/ngrp:6359ef999f3fb_all/playl
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Imagen TV" tvg-logo="https://i.imgur.com/lKrRvtS.png",Imagen TV
 https://jmp2.uk/plu-64e35aff6b1fdb0008ea8441.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-name="Ingenio TV" tvg-logo="https://i.imgur.co",Ingenio TV
+#EXTINF:-1 tvg-country="MX" tvg-name="Ingenio TV" tvg-logo="https://i.imgur.com/pAppH1M.png",Ingenio TV
 https://aprende-usea.streaming.media.azure.net/9317ea3f-03a0-4266-9292-ac97a0e41c4d/output-20230609-123537-manifest.ism/manifest(format=m3u8-cmaf).m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="ITV Deportes" tvg-logo="https://iili.io/J1kV1Bn.png",ITV Deportes
 https://thm-it-roku.otteravision.com/thm/it/it.m3u8
@@ -16867,6 +16867,8 @@ https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Las Estrellas Latin America" tvg-logo="https://i.imgur.com/g5ShxZ7.png",Las Estrellas Latin America
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
+#EXTINF:-1 tvg-country="MX" tvg-name="Las Estrellas Latin America" tvg-logo="https://i.imgur.com/g5ShxZ7.png",Las Estrellas Latin America
+http://38.44.109.41:8003/play/a0he
 #EXTINF:-1 tvg-country="MX" tvg-name="Las Estrellas Latin America" tvg-logo="https://i.imgur.com/g5ShxZ7.png",Las Estrellas Latin America
 http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Las Estrellas Latin America" tvg-logo="https://i.imgur.com/g5ShxZ7.png",Las Estrellas Latin America
@@ -16981,9 +16983,9 @@ https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 http://190.61.55.34:2401/play/a06t/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Telemax" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/84/YouToo_America_logo.png",Telemax
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-name="Teleplay Sureste" tvg-logo="https://i.imgur.com/MeV5N08.png",Teleplay Sureste
+#EXTINF:-1 tvg-country="MX" tvg-name="Teleplay Sureste" tvg-logo="https://i.imgur.com/M",Teleplay Sureste
 https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
-#EXTINF:-1 tvg-country="MX" tvg-name="Teleplay Sureste" tvg-logo="https://i.imgur.com/MeV5N08.png",Teleplay Sureste
+#EXTINF:-1 tvg-country="MX" tvg-name="Teleplay Sureste" tvg-logo="https://i.imgur.com/M",Teleplay Sureste
 https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Teleritmo" tvg-logo="https://i.imgur.com/9s380Bz.png",Teleritmo
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
@@ -17037,6 +17039,8 @@ https://s5.mexside.net:1936/tvmigrante/tvmigrante/playlist.m3u8
 https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="TV UJAT" tvg-logo="https://i.imgur.com/4demWOi.png",TV UJAT
 https://5e50264bd6766.streamlock.net/ujat/videoujat/playlist.m3u8
+#EXTINF:-1 tvg-country="MX" tvg-name="TVP Culiacan" tvg-logo="https://i.imgur.com/uX1S3kt.png",TVP Culiacan
+https://5ca3e84a76d30.streamlock.net/gpacifico1/smil:gpculiacan.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="TVP Los Mochis" tvg-logo="https://i.imgur.com/uX1S3kt.png",TVP Los Mochis
 https://5ca3e84a76d30.streamlock.net/gpacifico2/mochis.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="TVP Mazatlan" tvg-logo="https://i.imgur.com/uX1S3kt.png",TVP Mazatlan
@@ -17066,7 +17070,7 @@ https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="Vision Television" tvg-logo="https://i.imgur.com/HV5tgcM.png",Vision Television
 https://cloudvideo.servers10.com:8081/8016/index.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="WeatherSpy" tvg-logo="https://i.imgur.com/KIEKOt1.png",WeatherSpy
-https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
+https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.
 #EXTINF:-1 tvg-country="MX" tvg-name="XEJ-TDT" tvg-logo="https://i.imgur.com/iOYlKpF.png",XEJ-TDT
 https://stream.oursnetworktv.com/latin/juarez50/playlist.m3u8
 #EXTINF:-1 tvg-country="MX" tvg-name="XHBZC-TDT" tvg-logo="https://i.imgur.com/R3icGuG.png",XHBZC-TDT
@@ -17779,7 +17783,7 @@ https://uni01rtmp.tulix.tv/firstlight/firstlight.smil/playlist.m3u8
 https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
 #EXTINF:-1 tvg-country="NZ" tvg-name="Juice TV" tvg-logo="https://i.imgur.com/WaaaW0w.png",Juice TV
 https://juicex.nz/hls/mystream.m3u8
-#EXTINF:-1 tvg-country="NZ" tvg-name="Kordia TV" tvg-logo="https://i.imgur.com/BQ0qWzX.png",Kordia TV
+#EXTINF:-1 tvg-country="NZ" tvg-name="Juice TV" tvg-logo="https://i.imgur.com/WaaaW0w.png",Juice TV
 https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 #EXTINF:-1 tvg-country="NZ" tvg-name="Parliament TV" tvg-logo="https://i.imgur.com/2aHW4q7.png",Parliament TV
 https://ptvlive.kordia.net.nz/out/v1/daf20b9a9ec5449dadd734e50ce52b74/index.m3u8
@@ -19559,8 +19563,8 @@ https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
 https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Aleph News" tvg-logo="https://i.imgur.com/qPRQZMI.png",Aleph News
 https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="Angelus TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512",Angelus TV
-https://video.angelustv.ro/hls/angelustv.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-name="Alfa Omega TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e3/Aotv_logo_svg.svg/revision/latest/scale-to-width-down/512",Alfa Omega TV
+https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Antena 1" tvg-logo="https://i.imgur.com/EPmwuuv.png",Antena 1
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Antena 3 CNN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512",Antena 3 CNN
@@ -19615,6 +19619,8 @@ https://flash1.bogulus1.cfd/boly/usergenr9j8s2t.m3u8
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Bollywood HD" tvg-logo="https://i.imgur.com/scDKOLS.png",Bollywood HD
 http://103.213.31.109:90/BollywoodHD/playlist.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-name="Boom TV" tvg-logo="https://live.radioboom.ro/live-tv/poster.jpg",Boom TV
+https://tvboom.ro/live-tv/live.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Bucovina TV" tvg-logo="https://i.imgur.com/6klhXxp.png",Bucovina TV
 https://www.bucovinatv.ro/proxy/video/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Chefi la cutite" tvg-logo="https://assets.antenaplay.ro/2026/11/04/G8N7skUwdPOXMI5hwmDm.png",Chefi la cutite
@@ -19627,7 +19633,7 @@ https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="CineWow" tvg-logo="https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png",CineWow
 https://hls01ns.antenaplay.ro/hls/cinewow-sd/index.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="CineWow" tvg-logo="https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png",CineWow
+#EXTINF:-1 tvg-country="RO" tvg-name="Columna TV" tvg-logo="https://i.imgur.com/C5dIgsc.png",Columna TV
 https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Comedy Play" tvg-logo="https://i.imgur.com/6kAeVOk.png",Comedy Play
 https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
@@ -19641,6 +19647,8 @@ https://5bb3298db4821.streamlock.net/ctv/livecredo/playlist.m3u8
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="DeParinti.ro" tvg-logo="https://assets.antenaplay.ro/2023/11/21/EO57SfnF8caVPEaQFs4Z.png",DeParinti.ro
 https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-name="Digi 24" tvg-logo="https://i.imgur.com/qmRnD0M.png",Digi 24
+https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Digi Sport 1" tvg-logo="https://i.imgur.com/5zMxDYq.png",Digi Sport 1
 http://92.83.151.161:8808/play/a041/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Digi Sport 2" tvg-logo="https://i.imgur.com/KWDUi3v.png",Digi Sport 2
@@ -19715,10 +19723,8 @@ https://online.tvimpact.live/hls/impact_tv.m3u8
 https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Inedit TV" tvg-logo="https://i.imgur.com/HcFpNwA.png",Inedit TV
 https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="Info HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Info",Info HD
+#EXTINF:-1 tvg-country="RO" tvg-name="Info HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/ec/Info_TV_Deva.png/revision/latest?cb=20241109152015",Info HD
 https://netstreaming.eu/InfoHd.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="Informatia TV" tvg-logo="https://i.imgur.com/P1ZbVRg.png",Informatia TV
-https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Insula non stop" tvg-logo="https://assets.antenaplay.ro/2026/08/20/DlZIyQ0kSAH3YYj30Ovi.png",Insula non stop
 https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Intermedia TV" tvg-logo="https://i.imgur.com/cNXM4Mu.png",Intermedia TV
@@ -19731,7 +19737,7 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch2/stream.m3u8
 https://jobtvserver.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="JOB TV" tvg-logo="https://i.imgur.com/UzcZNe3.png",JOB TV
 https://jobtvserver.eu/hls/stream_src/index.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="Kan" tvg-logo="https://i.imgur.com/15ILp0P.png",Kan
+#EXTINF:-1 tvg-country="RO" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/15ILp0P.png",Kanal D
 https://stream1.kanald.ro/iphone/knd-live.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Kanal D2" tvg-logo="https://i.imgur.com/0SMSIm9.png",Kanal D2
 https://stream2.kanald.ro/iphone/knd2-live.m3u8
@@ -19743,6 +19749,8 @@ https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
 http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="M9TV Romania" tvg-logo="https://i.imgur.com/hRBNoVD.png",M9TV Romania
 https://netstreaming.eu/m9tv.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-name="Magic TV" tvg-logo="https://i.imgur.com/9izrr4d.png",Magic TV
+https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="mditv" tvg-logo="https://mditv.ro/wp-content/uploads/2025/02/LOGO_MDITV-3.png",mditv
 http://91.235.165.117:8001/play/a01p/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="MediCOOL TV" tvg-logo="https://i.imgur.com/Xe7x1k2.png",MediCOOL TV
@@ -19875,7 +19883,7 @@ https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
 https://live.sangeorztv.ro:8443/live/index.m3u8?cookieCheck=1
 #EXTINF:-1 tvg-country="RO" tvg-name="Sens TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Sens_TV.png/revision/latest?cb=20231211141523",Sens TV
 https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="Shop On TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9c/Shop_On_TV.svg/revision/latest?cb=20260124210444",Shop On TV
+#EXTINF:-1 tvg-country="RO" tvg-name="Shop On TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/imag",Shop On TV
 https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Smart Radio" tvg-logo="https://www.smartradio.ro/wp-content/themes/smart-radio/img/Logo_SmartRadio.png",Smart Radio
 https://streamw.m.ro/Regie/radio.stream/chunklist.m3u8
@@ -19909,7 +19917,7 @@ https://stream.tequilamusic.net/hls/tequila_tv.m3u8
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Timeless Dizi Channel" tvg-logo="https://i.imgur.com/s3Sqd4L.png",Timeless Dizi Channel
 https://atlantida1.aquax1.cfd/dizy/usergendlk0tas9c.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="TLC" tvg-logo="https://upload",TLC
+#EXTINF:-1 tvg-country="RO" tvg-name="TLC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC
 http://91.235.165.117:8001/play/a08f/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="TraLaLa DSN" tvg-logo="https://tralaladsn.ro/assets/identity/logo.svg",TraLaLa DSN
 https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
@@ -19923,7 +19931,7 @@ http://91.235.165.117:8001/play/a08c/index.m3u8
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="TV Arad" tvg-logo="https://i.imgur.com/4yZV72X.png",TV Arad
 https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="TV AS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631",TV AS
+#EXTINF:-1 tvg-country="RO" tvg-name="TV AS" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=2",TV AS
 https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="TV Paprika" tvg-logo="https://i.imgur.com/3fuXBHT.png",TV Paprika
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8
@@ -19967,6 +19975,10 @@ http://82.208.141.70:8778/1.m3u8
 https://tvr-tvriasi.cdn.zitec.com/live/tvriasi/main.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="TVR Info" tvg-logo="https://i.imgur.com/7oE7ThR.png",TVR Info
 https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-name="TVR International" tvg-logo="https://i.imgur.com/w28wcHs.png",TVR International
+https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
+#EXTINF:-1 tvg-country="RO" tvg-name="TVR International" tvg-logo="https://i.imgur.com/w28wcHs.png",TVR International
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tvr_international/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="TVR Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",TVR Sport
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="TVR Sport" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TVR_Sport_Logo_2023.svg/960px-TVR_Sport_Logo_2023.svg.png",TVR Sport
@@ -19979,10 +19991,8 @@ https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.
 http://92.83.151.161:8808/play/a054/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="UTV" tvg-logo="https://i.imgur.com/aBdz9IT.png",UTV
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="Viasat K" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",Viasat K
+#EXTINF:-1 tvg-country="RO" tvg-name="Viasat Kino" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",Viasat Kino
 http://91.235.165.117:8001/play/a055/index.m3u8
-#EXTINF:-1 tvg-country="RO" tvg-name="Viasat K" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",Viasat K
-https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/tivi10/usergenrxs4f7zc.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Warner TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner TV
 http://91.235.165.117:8001/play/a08h/index.m3u8
 #EXTINF:-1 tvg-country="RO" tvg-name="Zece TV" tvg-logo="https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp",Zece TV
@@ -24074,8 +24084,6 @@ https://dash2.antik.sk/live/test_tridsatsest_hd_atktv/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Apostrophe TV" tvg-logo="https://i.imgur.com/LCXvbQX.png",Apostrophe TV
 https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Army TV" tvg-logo="https://i.imgur.com/pGByjbh.png",Army TV
-https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Army TV" tvg-logo="https://i.imgur.com/pGByjbh.png",Army TV
 http://195.54.52.40/test/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="ATR" tvg-logo="https://i.imgur.com/lRJAXC7.png",ATR
 https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8
@@ -24107,7 +24115,7 @@ https://langate.tv/promin/live_720/index.m3u8
 http://edge3.iptv.macc.com.ua/life/magnolia_3/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Dacha" tvg-logo="https://i.imgur.com/xq6p9BZ.png",Dacha
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="D" tvg-logo="https://i.imgur.com/3cjaXIF.png",D
+#EXTINF:-1 tvg-country="UA" tvg-name="DIM" tvg-logo="https://i.imgur.com/3cjaXIF.png",DIM
 https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Dnipro TV" tvg-logo="https://i.imgur.com/mbPTVh1.png",Dnipro TV
 http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
@@ -24137,6 +24145,8 @@ https://freedom.cdn-01.cosmonova.net.ua/mobile-app/main/freedom/master.m3u8
 https://stream.uagit.tv/gittv.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Glas" tvg-logo="https://i.imgur.com/l5FEP9w.png",Glas
 http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
+#EXTINF:-1 tvg-country="UA" tvg-name="Happy Radio TV" tvg-logo="https://i.imgur.com/PAw36qJ.png",Happy Radio TV
+https://tv.mediacp.eu:8081/happyradio/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Herson Plyus" tvg-logo="https://i.imgur.com/DKDVoyD.png",Herson Plyus
 http://46.175.163.130/ks_plus/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="History Ukraine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png",History Ukraine
@@ -24160,8 +24170,6 @@ https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Islandia" tvg-logo="https://i.imgur.com/9ql4jXv.png",Islandia
 https://cdn15.live-tv.cloud/ua_infinitas_tv/islandiya-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="ITV" tvg-logo="https://i.imgur.com/NZdT9yJ.png",ITV
-https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="ITV" tvg-logo="https://i.imgur.com/NZdT9yJ.png",ITV
 http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Izmail TV" tvg-logo="https://i.imgur.com/CxsUpGz.png",Izmail TV
 https://cdn10.live-tv.cloud/izod/izod-abr-lq/playlist.m3u8
@@ -24176,13 +24184,11 @@ https://ext.cdn.nashnet.tv/228.0.0.50/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Lugansk 24" tvg-logo="https://i.imgur.com/AihoVc0.png",Lugansk 24
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Lux TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Lux_TV_2.png",Lux TV
-http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxr
+http://777905.live.tvstitch.com/stream.m3u8?channel=431&m=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9sdXgtdHYvdmlkZW8ubTN1OD90b2tlbj1leUpoYkdjaU9pSklVekkxTmlJc0luUjVjQ0k2SWtwWFZDSjkuZXlKamFHRnVibVZzWDJsa0lqbzBNekVzSW1Ob1lXNXVaV3hmYm1GdFpTSTZJa3hWV0NCVVZpSXNJbWx3SWpvaU1UYzRMakV6Tmk0ME1pNHlNakFpTENKamIzVnVkSEo1SWpvaVZXdHlZV2x1WlNJc0luVnpaWEpmYVdRaU9tNTFiR3dzSW5WelpYSmZjR2h2Ym1VaU9tNTFiR3dzSW5WelpYSmZjbTlzWlhNaU9sdGRMQ0p3Y205bWFXeGxYMmxrSWpwdWRXeHNMQ0p6WlhOemFXOXVYMmxrSWpvaU56ZGpabVUzTkdJdE1USmtaQzAwTTJSbExXSmtNVGt0WVRKaFptUmtabUUwT0RWaElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hOekk0TnpOOS5GV2NmZDBhOV93dEVONmozWS1GaFNFYzFjbV9uamh1VVZmWjhiZzVLcG84
 #EXTINF:-1 tvg-country="UA" tvg-name="M1" tvg-logo="https://i.imgur.com/wbRdUw8.png",M1
 http://dtv.vol.net.ua/M1-HD/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Mega" tvg-logo="https://i.imgur.com/Hsr0EvO.png",Mega
 http://dtv.vol.net.ua/MEGA_HD/index.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Mega" tvg-logo="https://i.imgur.com/Hsr0EvO.png",Mega
-https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Megogo Music" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/04/MEGOGO_Music_%28%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%29.png",Megogo Music
 https://ext.cdn.nashnet.tv/228.0.2.214/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Misto+" tvg-logo="https://i.imgur.com/NHjg1Jm.png",Misto+
@@ -24203,8 +24209,6 @@ https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="NTN" tvg-logo="https://i.imgur.com/AmyCNJv.png",NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Obozrevatel TV" tvg-logo="https://i.imgur.com/ubldSBv.png",Obozrevatel TV
-https://ext.cdn.nashnet.tv/228.0.0.148/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Obshchestvennoe Nezavisimoe Televidenie" tvg-logo="https://i.imgur.com/jFP50g2.png",Obshchestvennoe Nezavisimoe Televidenie
 http://85.238.112.40:8810/hls_sec/239.33.75.33-.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="One Planet" tvg-logo="https://i.imgur.com/N7FBNjV.png",One Planet
@@ -24215,8 +24219,6 @@ http://ftp.orbita.dn.ua/hls/orbita.m3u8
 https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Pershiy XTV Media" tvg-logo="https://i.imgur.com/M7oDym3.png",Pershiy XTV Media
 https://hls.xtvmedia.pp.ua:8443/hls/trk1tv.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Pershyi" tvg-logo="https://i.imgur.com/osTQLED.png",Pershyi
-https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Pervyy gorodskoy. Odessa" tvg-logo="https://i.imgur.com/8qdc6aO.png",Pervyy gorodskoy. Odessa
 http://91.194.79.46:8081/stream2/channel2/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Pervyy gorodskoy. Odessa" tvg-logo="https://i.imgur.com/8qdc6aO.png",Pervyy gorodskoy. Odessa
@@ -24231,7 +24233,7 @@ http://138.201.201.47//playlist.php?id=pravda_lviv
 http://dtv.vol.net.ua/ProKino/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="PTV" tvg-logo="https://i.imgur.com/WDHoSVz.png",PTV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Rada TV" tvg-logo="https://upload.wikimedia.",Rada TV
+#EXTINF:-1 tvg-country="UA" tvg-name="Rada TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rada_TV_%282021%29.svg/960px-Rada_TV_%282021%29.svg.png",Rada TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/rada-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="RAZ 3 International" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/Raz_3_%282026%29.png",RAZ 3 International
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
@@ -24239,12 +24241,14 @@ https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 http://85.238.112.40:8810/hls_sec/online/list-renome.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Reporter" tvg-logo="https://i.imgur.com/LyA3kBR.png",Reporter
 http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Rivne 1" tvg-logo="https://i.imgur.com/ytz7jYV.png",Rivne 1
+#EXTINF:-1 tvg-country="UA" tvg-name="Rivne 1" tvg-logo="https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8",Rivne 1
 https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Rybalka" tvg-logo="https://i.imgur.com/NafW0xT.png",Rybalka
 https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Sfera-TV" tvg-logo="https://i.imgur.com/S1h1t0G.png",Sfera-TV
 http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
+#EXTINF:-1 tvg-country="UA" tvg-name="Sfera-TV" tvg-logo="https://i.imgur.com/S1h1t0G.png",Sfera-TV
+https://cdn10.live-tv.cloud/sferarv/sferarv-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Simon" tvg-logo="https://i.imgur.com/FfYVCJC.png",Simon
 https://hls.simon.ua/live-HD/live/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="SK 1" tvg-logo="https://i.imgur.com/XiXwr5h.png",SK 1
@@ -24253,7 +24257,7 @@ http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Sonce" tvg-logo="https://i.imgur.com/MrkQLTp.png",Sonce
 https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Super+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Super%2B_UA_%282024%29.svg/960px-Super%2B_UA_%282024%29.svg.png",Super+
+#EXTINF:-1 tvg-country="UA" tvg-name="Super+" tvg-logo="https://u",Super+
 http://dtv.vol.net.ua/super_plus/index.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Cherkasy" tvg-logo="https://i.imgur.com/VghLoDS.png",Suspilne. Cherkasy
 https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
@@ -24267,7 +24271,7 @@ https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
 http://138.201.201.47/playlist.php?id=suspilne-donbas
 #EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Ivano-Frankivsk" tvg-logo="https://i.imgur.com/ApKFK5p.png",Suspilne. Ivano-Frankivsk
 https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Kharkiv",Suspilne. Kharkiv
+#EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Kharkiv" tvg-logo="https://i.imgur.com/D00PIKE.png",Suspilne. Kharkiv
 https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Kherson" tvg-logo="https://i.imgur.com/HUyl87C.png",Suspilne. Kherson
 https://cdn15.live-tv.cloud/suspilne/uakherson-abr/playlist.m3u8
@@ -24305,7 +24309,7 @@ https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
 https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Zaporizhzhya" tvg-logo="https://i.imgur.com/SZWteS9.png",Suspilne. Zaporizhzhya
 https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
-#EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Zhytomyr" tvg-logo="https://i.imgur.com/lCv1Xaq.png",Suspilne. Zhytomyr
+#EXTINF:-1 tvg-country="UA" tvg-name="Suspilne. Zhytomyr" tvg-logo="https://i.imgur.com/lCv1Xa",Suspilne. Zhytomyr
 https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 #EXTINF:-1 tvg-country="UA" tvg-name="Svarozhychy" tvg-logo="https://i.imgur.com/VnAgQA4.png",Svarozhychy
 http://svarozhichi.cdn-03.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
