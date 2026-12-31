@@ -12373,6 +12373,8 @@ https://verginanews.gr:8443/hls_live/stream1.m3u8
 http://web.onair-radio.eu:1935/explorecy/explorecy/playlist.m3u8
 #EXTINF:-1 tvg-country="GR" tvg-name="Zougla TV" tvg-logo="https://i.imgur.com/AmW9d6H.jpg",Zougla TV
 https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8
+#EXTINF:-1 tvg-country="GT" tvg-name="A+ Guate" tvg-logo="https://i.imgur.com/BtGK7iZ.png",A+ Guate
+http://45.130.161.15:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-name="Amigos TV Chiquimula" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",Amigos TV Chiquimula
 http://45.166.93.156:9999/play/a0j2/index.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-name="Amigos TV Chiquimula" tvg-logo="https://i.ibb.co/tLhcNTD/amigos-tv-chiquimula.png",Amigos TV Chiquimula
@@ -12391,9 +12393,9 @@ http://168.228.44.241:9999/play/a01m/index.m3u8
 http://179.60.224.196:8000/play/a0dv/index.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-name="Canal 13" tvg-logo="https://i.imgur.com/C1yVU3J.png",Canal 13
 http://190.61.101.11:7050/play/a07f/index.m3u8
-#EXTINF:-1 tvg-country="GT" tvg-name="Canal 13 Chiquimula" tvg-logo="https://scontent.fgua13-1.fna.fbcdn.net/v/t39.30808-6/841533063_2004411224260271_3379917015417336204_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=hMG-8Vr_VJcQ7kNvwGTXw7g&_nc_oc=Adr_H8nFtoVtkkocFCfnj8k3-dcY1haZjkf_31ptYbwkvoXA6QQRo6-P-DKaKT-ZKqHBxKVcVpa0QhBTTl_2bSur&_nc_zt=23&_nc_ht=scontent.fgua13-1.fna&_nc_gid=WsfZOEA4uGDavxF5-Ldntw&_nc_ss=7b3a8&oh=00_AQQ8xEJjbZfwX9Rekt6bH-vgHf2l8OhcgEfeIPQhO4O2dw&oe=6B0D1507",Canal 13 Chiquimula
+#EXTINF:-1 tvg-country="GT" tvg-name="Canal 13 Chiquimula" tvg-logo="https://scontent.fgua13-1.fna.fbcdn.net/v/t39.30808-6/841533063_2004411224260271_3379917015417336204_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&c",Canal 13 Chiquimula
 https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
-#EXTINF:-1 tvg-country="GT" tvg-name="Ca" tvg-logo="https://i.imgur.com/INKZvlN.png",Ca
+#EXTINF:-1 tvg-country="GT" tvg-name="Canal 13 Esquipulas" tvg-logo="https://i.imgur.com/INKZvlN.png",Canal 13 Esquipulas
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-name="Canal 27" tvg-logo="https://i.imgur.com/eA4vt8A.png",Canal 27
 https://live.canal27.tv:3633/live/canal27live.m3u8
@@ -12467,7 +12469,7 @@ https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
 https://eu1.servers10.com:8081/8338/index.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-name="Multivision Canal 3" tvg-logo="https://i.imgur.com/6bdj2BV.jpg",Multivision Canal 3
 https://stream.digitalgt.com:3136/live/multivisionlive.m3u8
-#EXTINF:-1 tvg-country="GT" tvg-name="Multivision Canal 3" tvg-logo="https://i.imgur.com/6bdj2BV.jpg",Multivision Canal 3
+#EXTINF:-1 tvg-country="GT" tvg-name="Multivision Sports" tvg-logo="https://i.imgur.com/wLjSSo2.jpg",Multivision Sports
 https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
 #EXTINF:-1 tvg-country="GT" tvg-name="Nim TV" tvg-logo="https://i.imgur.com/mBNOSzl.png",Nim TV
 https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
@@ -22383,6 +22385,8 @@ https://hls.newworldtv.com/nw-magazine/video/live.m3u8
 https://cdn140m.panaccess.com/HLS/RTVJA/index.m3u8
 #EXTINF:-1 tvg-country="TG" tvg-name="SOS Docteur TV" tvg-logo="https://i.imgur.com/wQpooHw.png",SOS Docteur TV
 https://wmoy82n4y2a7-hls-live.5centscdn.com/sostv/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-country="TG" tvg-name="Television Espoir 47" tvg-logo="https://i.imgur.com/utBh0xL.png",Television Espoir 47
+https://cdn140m.panaccess.com/HLS/Espoir47/index.m3u8
 #EXTINF:-1 tvg-country="TG" tvg-name="TVT" tvg-logo="https://i.imgur.com/WtXonN9.png",TVT
 http://69.64.57.208/tvt/playlist.m3u8
 #EXTINF:-1 tvg-country="TH" tvg-name="13 Siam Thai" tvg-logo="https://i.imgur.com/FvEp1S2.png",13 Siam Thai
